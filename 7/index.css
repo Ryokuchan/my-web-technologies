@@ -1,0 +1,41 @@
+body{
+    display: flex;
+    flex-direction: column;
+}
+form{
+    margin-top: 10px;
+}
+textarea{
+    margin-top: 10px;
+    width: 220px;
+    height: 50px;
+}
+
+span{
+    margin-left: 10px;
+}
+#label{
+    display: flex;
+    width: 80%;
+}
+
+#radio{
+    border: 1px black solid;
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 5px 10px;
+}
+
+#ta1{
+    resize: both;
+}
+#ta2{
+    resize: none;
+}
+#ta3{
+    resize: horizontal;
+}
+#ta4{
+    resize: vertical;
+}

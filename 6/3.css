@@ -1,0 +1,46 @@
+h1 {
+	text-align: center;
+}
+
+
+h2 {
+	clear: both;
+	color: palevioletred;
+	text-align: center;
+}
+
+p {	
+	text-align: justify;
+	font-size: 16px;
+	margin: 10px 0;
+	text-indent: 50px;
+	line-height: 1.5;
+}
+
+b {
+	color: rgb(2, 0, 128);
+}
+
+.bord_1 {
+	margin: 0 auto;
+	padding: 0px 15px 5px 20px;
+	border: 2px solid grey;
+	width: 700px;
+	height: 1080px;
+}
+
+a{
+	color: palevioletred;
+}
+
+a:link, .bord a:visited{
+	color: palevioletred;;
+	text-decoration: none;
+	float: right;
+	padding: 5px 20px 0px 0px;
+}
+
+a:hover{
+	color:red;
+	text-decoration: underline;
+}

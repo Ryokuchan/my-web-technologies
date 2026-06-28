@@ -1,0 +1,332 @@
+body{
+	height: 250px;
+}
+.box article{
+	width: 50px;
+	height: 50px;
+	position: absolute;
+}
+#elem1{
+	border: 1px solid red;
+	left: 30px;
+	top: 30px;
+}
+#elem2{
+	border: 1px solid blue;
+	left: 100px;
+	top: 100px;
+}
+#elem3{
+	border: 1px solid green;
+	left: 170px;
+	top: 170px;
+}
+
+/*-------------------------------------------------*/
+
+#elem4{
+	border: 1px solid red;
+	left: 30px;
+	top: 250px;
+}
+#elem5{
+	border: 1px solid blue;
+	left: 100px;
+	top: 250px;
+}
+#elem6{
+	border: 1px solid green;
+	left: 170px;
+	top: 250px;
+}
+
+/*-------------------------------------------------*/
+
+#elem7{
+	border: 1px solid red;
+	left: 30px;
+	top: 350px;
+}
+#elem8{
+	border: 1px solid blue;
+	left: 60px;
+	top: 380px;
+}
+#elem9{
+	border: 1px solid green;
+	left: 90px;
+	top: 410px;
+}
+
+/*-------------------------------------------------*/
+
+#elem10{
+	background-color:red;
+	left: 30px;
+	top: 500px;
+}
+#elem11{
+	background-color:blue;
+	left: 60px;
+	top: 530px;
+}
+#elem12{
+	background-color:green;
+	left: 90px;
+	top: 560px;
+}
+
+/*-------------------------------------------------*/
+
+#elem13{
+	background-color:red;
+	left: 30px;
+	top: 660px;
+}
+#elem14{
+	background-color:blue;
+	left: 60px;
+	top: 690px;
+    z-index: 1;
+}
+#elem15{
+	background-color:green;
+	left: 90px;
+	top: 710px;
+}
+
+/*-------------------------------------------------*/
+
+#elem16{
+	background-color:red;
+	left: 30px;
+	top: 800px;
+}
+#elem17{
+	background-color:blue;
+	left: 60px;
+	top: 830px;
+    z-index: -1;
+}
+#elem18{
+	background-color:green;
+	left: 90px;
+	top: 860px;
+}
+
+/*-------------------------------------------------*/
+
+#elem19{
+	background-color:red;
+	left: 30px;
+	top: 1000px;
+    z-index: 1;
+}
+#elem20{
+	background-color:blue;
+	left: 60px;
+	top: 1030px;
+}
+#elem21{
+	background-color:green;
+	left: 90px;
+	top: 1060px;
+    z-index: -1;
+}
+
+/*#############################################################*/
+
+#wrapper{
+	position: relative;
+	width: 500px;
+	height: 400px;
+	margin: 0px auto;
+	border: 1px solid green;
+    margin-bottom: 50px;
+}
+
+#elem30{
+	border: 1px solid red;
+	position: absolute;
+	left: 100px;
+	top: 100px;
+	width: 100px;
+	height: 100px;
+}
+
+/*-------------------------------------------------*/
+
+
+#wrapper1{
+	position: relative;
+	width: 500px;
+	height: 400px;
+	margin: 0px auto;
+	background-color: green;
+    margin-bottom: 50px;
+}
+#elem31{
+	background-color: white;
+	position: absolute;
+	left: 50px;
+	top: 50px;
+	width: 100px;
+	height: 100px;
+}
+#elem32{
+	background-color: white;
+	position: absolute;
+	left: 350px;
+	top: 250px;
+	width: 100px;
+	height: 100px;
+}
+
+/*----------------------------------*/
+
+#wrapper2{
+	position: relative;
+	width: 200px;
+	height: 430px;
+	margin: 0px auto;
+	border: 1px solid black;
+    margin-bottom: 50px;
+}
+
+#elem33{
+	border: 1px solid black;
+	background-color: red;
+	position: absolute;
+	left: 50px;
+	top: 50px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+}
+#elem34{	
+	background-color: yellow;
+	border: 1px solid black;
+	position: absolute;
+	left: 50px;
+	top: 160px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+}
+#elem35{
+	border: 1px solid black;
+	background-color: green;
+	position: absolute;
+	left: 50px;
+	top: 270px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+}
+
+/*###############################################################*/
+
+#face1{
+    width: 500px;
+    height: 500px;
+    background-color: green;
+    border-radius: 250px;
+    position: relative;
+    margin: 0px auto;
+}
+#eye11{
+	background-color: white;
+	position: absolute;
+	left: 100px;
+	top: 100px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+}
+#eye12{
+	background-color: white;
+	position: absolute;
+	left: 300px;
+	top: 100px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+}
+#nose1{
+    background-color: white;
+	position: absolute;
+	left: 210px;
+	top: 210px;
+	width: 75px;
+	height: 75px;
+}
+#mouth1{
+    background-color: white;
+	position: absolute;
+	left: 125px;
+	top: 350px;
+	width: 250px;
+	height: 15px;
+}
+
+/*----------------------------------*/
+#face2{
+    width: 500px;
+    height: 500px;
+    background-color: #C4CD14;
+    border-radius: 250px;
+    position: relative;
+    margin: 0px auto;
+}
+#eye21{
+	background-color: white;
+	position: absolute;
+	left: 100px;
+	top: 100px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+    z-index: 3;
+}
+#eye22{
+	background-color: white;
+	position: absolute;
+	left: 300px;
+	top: 100px;
+	width: 100px;
+	height: 100px;
+	border-radius: 50px;
+    z-index: 3;
+}
+
+#nose2{
+	background-color: #fff;
+	position: absolute;
+	left: 200px;
+	top: 230px;
+	width: 100px;
+	height: 100px;
+	z-index: 3;
+	border-radius: 50px;
+	
+}
+#mouth21{
+	background-color: #fff;
+	position: absolute;
+	left: 150px;
+	top: 255px;
+	width: 200px;
+	height: 200px;
+	border-radius: 100px;
+	z-index: 1;
+}
+#mouth22{
+	background-color: #C4CD14;
+	position: absolute;
+	left: 100px;
+	top: 100px;
+	width: 300px;
+	height: 300px;
+	border-radius: 150px;
+	z-index: 2;
+}

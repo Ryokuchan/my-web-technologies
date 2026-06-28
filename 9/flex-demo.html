@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Flex Demo</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f0f0f0;
+            padding: 24px;
+        }
+
+        h1 { font-size: 20px; color: #222; margin-bottom: 28px; }
+        h2 { font-size: 12px; color: #777; text-transform: uppercase; letter-spacing: 1px; margin: 32px 0 10px; }
+
+        .b {
+            width: 50px;
+            height: 50px;
+            background: #4a90d9;
+            border-radius: 8px;
+            flex-shrink: 0;
+        }
+
+        .demo {
+            background: #dde8f0;
+            padding: 12px;
+            display: flex;
+            gap: 8px;
+        }
+
+        .card {
+            display: inline-flex;
+            flex-direction: column;
+            gap: 6px;
+        }
+        .card-label {
+            font-size: 12px;
+            color: #444;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 220px);
+            gap: 12px;
+        }
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(4, 180px);
+            gap: 12px;
+        }
+        .col-list {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            max-width: 480px;
+        }
+    </style>
+</head>
+<body>
+
+<h2>flex-direction</h2>
+<div class="grid-4">
+
+    <div class="card">
+        <span class="card-label">row — слева направо</span>
+        <div class="demo" style="flex-direction:row; align-items:center; height:80px;">
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">row-reverse — справа налево</span>
+        <div class="demo" style="flex-direction:row-reverse; align-items:center; height:80px;">
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">column — сверху вниз</span>
+        <div class="demo" style="flex-direction:column; width:80px; height: 200px;">
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">column-reverse — снизу вверх</span>
+        <div class="demo" style="flex-direction:column-reverse; width:80px; height: 200px;">
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+</div>
+
+<h2>justify-content</h2>
+<div class="col-list">
+
+    <div class="card">
+        <span class="card-label">flex-start</span>
+        <div class="demo" style="justify-content:flex-start; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">flex-end</span>
+        <div class="demo" style="justify-content:flex-end; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">center</span>
+        <div class="demo" style="justify-content:center; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">space-between — крайние у стенок, остальные равномерно</span>
+        <div class="demo" style="justify-content:space-between; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">space-around — отступы по краям вдвое меньше</span>
+        <div class="demo" style="justify-content:space-around; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">space-evenly — все отступы одинаковые</span>
+        <div class="demo" style="justify-content:space-evenly; align-items:center; height:70px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+</div>
+
+<h2>align-items — выравнивание по поперечной оси</h2>
+<div class="grid-4">
+
+    <div class="card">
+        <span class="card-label">flex-start</span>
+        <div class="demo" style="align-items:flex-start; height:130px;">
+            <div class="b"></div>
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">flex-end</span>
+        <div class="demo" style="align-items:flex-end; height:130px;">
+            <div class="b"></div>
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">center</span>
+        <div class="demo" style="align-items:center; height:130px;">
+            <div class="b"></div>
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">stretch — растягиваются на всю высоту</span>
+        <div class="demo" style="align-items:stretch; height:130px;">
+            <div class="b"></div>
+            <div class="b"></div>
+            <div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">baseline — по базовой линии текста</span>
+        <div class="demo" style="align-items:baseline; height:130px; gap:16px; padding:16px 12px;">
+            <span style="font-size:13px; font-weight:bold; color:#222;">JS</span>
+            <span style="font-size:26px; font-weight:bold; color:#222;">CSS</span>
+            <span style="font-size:44px; font-weight:bold; color:#222;">HTML</span>
+        </div>
+    </div>
+
+</div>
+
+<h2>align-self — каждый элемент сам решает</h2>
+<div class="card" style="display:inline-flex;">
+    <span class="card-label">flex-start / center / flex-end на одном контейнере</span>
+    <div class="demo" style="height:150px; align-items:stretch; gap:16px; width:280px;">
+        <div style="display:flex; flex-direction:column; gap:4px; align-items:center;">
+            <div class="b" style="align-self:flex-start;"></div>
+            <span style="font-size:10px; color:#555;">flex-start</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:4px; align-items:center; justify-content:center;">
+            <div class="b" style="align-self:center;"></div>
+            <span style="font-size:10px; color:#555;">center</span>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:4px; align-items:center; justify-content:flex-end;">
+            <div class="b" style="align-self:flex-end;"></div>
+            <span style="font-size:10px; color:#555;">flex-end</span>
+        </div>
+    </div>
+</div>
+
+<h2>align-content — выравнивание рядов (нужен flex-wrap)</h2>
+<div class="grid">
+
+    <div class="card">
+        <span class="card-label">flex-start — ряды у начала</span>
+        <div class="demo" style="flex-wrap:wrap; align-content:flex-start; width:220px; height:160px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">flex-end — ряды у конца</span>
+        <div class="demo" style="flex-wrap:wrap; align-content:flex-end; width:220px; height:160px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">center — ряды по центру</span>
+        <div class="demo" style="flex-wrap:wrap; align-content:center; width:220px; height:160px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">space-between — ряды у краёв и равномерно</span>
+        <div class="demo" style="flex-wrap:wrap; align-content:space-between; width:220px; height:160px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+</div>
+
+<h2>flex-wrap</h2>
+<div class="grid">
+
+    <div class="card">
+        <span class="card-label">nowrap — всё в одну строку, блоки сжимаются</span>
+        <div class="demo" style="flex-wrap:nowrap; width:220px; height:70px; align-items:center;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">wrap — лишние блоки переносятся вниз</span>
+        <div class="demo" style="flex-wrap:wrap; width:220px;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+    <div class="card">
+        <span class="card-label">wrap-reverse — перенос идёт вверх, первый ряд снизу</span>
+        <div class="demo" style="flex-wrap:wrap-reverse; width:220px; height:130px; align-content:flex-end;">
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+            <div class="b"></div><div class="b"></div><div class="b"></div>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

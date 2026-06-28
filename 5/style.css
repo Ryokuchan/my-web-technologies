@@ -1,0 +1,256 @@
+
+        
+		hr {
+            border: none;
+            margin: 50px 0px 50px 0px;
+        }
+
+        ul {
+            padding: 0px;
+            margin: 0px;
+			margin-bottom: 30px;
+        }
+
+        .menu1 {
+            color: blue;
+            list-style-position: inside;
+        }
+
+        .menu1 a:link,
+        .menu1 a:visited {
+            text-decoration: none;
+            color: blue;
+            font: 13px Arial;
+        }
+
+        .menu1 a:hover {
+            text-decoration: underline;
+            color: red;
+        }
+
+        .menu2 {
+            list-style-type: none;
+
+        }
+
+        .menu2 li {
+            margin-bottom: 5px;
+        }
+
+        .menu2 a:link,
+        .menu2 a:visited {
+            text-decoration: none;
+            color: blue;
+            font: 13px Arial;
+            border: 1px solid blue;
+
+            padding: 0px 5px;
+            line-height: 30px;
+        }
+
+        .menu2 a:hover {
+            font-weight: bold
+        }
+
+        .menu3 {
+            list-style-type: none;
+            width: 200px;
+        }
+
+        .menu3 li {
+            margin-bottom: 5px;
+        }
+
+        .menu3 a:link,
+        .menu3 a:visited {
+            text-decoration: none;
+            color: white;
+            font: 13px Arial;
+            background-color: gray;
+            border: 2px solid gray;
+            display: block;
+            padding: 0px 5px;
+            line-height: 30px;
+        }
+
+        .menu3 a:hover {
+            font-weight: bold;
+            background-color: white;
+            color: gray;
+            border: 2px solid darkgray;
+        }
+
+        .menu4 {
+            list-style-type: none;
+            width: 200px;
+        }
+
+        .menu4 li {
+            margin-bottom: 5px;
+        }
+
+        .menu4 a:link,
+        .menu4 a:visited {
+            text-decoration: none;
+            color: white;
+            font: 13px Arial;
+            background-color: blue;
+            border: 2px solid blue;
+            display: block;
+            padding: 0px 5px;
+            line-height: 30px;
+        }
+
+        .menu4 a:hover {
+            font-weight: bold;
+            background-color: white;
+            color: blue;
+            border: 2px solid blue;
+        }
+
+        .menu4 a .icon {
+            float: right;
+            margin-right: 5px;
+            visibility: hidden;
+        }
+
+        .menu4 a:hover .icon {
+            visibility: visible;
+        }
+
+        .menu5 {
+            list-style-type: none;
+        }
+
+        .menu5 li {
+            margin-right: 4px;
+            float: left;
+        }
+
+        .menu5 a:link,
+        .menu5 a:visited {
+            text-decoration: none;
+            color: blue;
+            font: 13px Arial;
+            border: 1px solid #1A31A2;
+            padding: 5px;
+        }
+
+        .menu5 a:hover,
+        .menu5 a.active {
+            color: red;
+        }
+
+        .menu6 {
+            list-style-type: none;
+        }
+
+        .menu6 li {
+            margin-right: 4px;
+            float: left;
+        }
+
+        .menu6 a:link,
+        .menu6 a:visited {
+            text-decoration: none;
+            color: blue;
+            font: 13px Arial;
+            border: 1px solid #1A31A2;
+            padding: 5px;
+        }
+
+        .menu6 a:hover,
+        .menu6 a.active {
+            color: white;
+            background-color: gray;
+            border: 1px solid gray;
+        }
+
+        .menu7 {
+            list-style-type: none;
+            display: flex;
+            gap: 10px;
+            padding: 10px;
+        }
+
+        .menu7 li {
+            text-align: center;
+        }
+
+        .menu7 a {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-decoration: none;
+            color: gray;
+            font: 13px Arial;
+            gap: 6px;
+        }
+
+        .menu7 svg {
+            width: 60px;
+            height: 40px;
+            fill: #bbb;
+        }
+
+        .menu7 a:hover svg {
+            fill: #2196F3;
+        }
+
+        .menu7 a:hover span {
+            color: #2196F3;
+        }
+
+        .menu8 {
+            list-style-type: none;
+            background-color: orange;
+            display: flex;
+            padding: 0;
+            margin: 0;
+        }
+
+        .menu8 a:link,
+        .menu8 a:visited {
+            display: block;
+            text-decoration: none;
+            color: white;
+            font: bold 13px Arial;
+            padding: 10px 18px;
+            background-color: orange;
+        }
+
+        .menu8 a:hover {
+            background-color: red;
+        }
+
+        .calendar {
+            border-collapse: collapse;
+            font: 13px Arial;
+            color: #5a6a7a;
+        }
+
+        .calendar th,
+        .calendar td {
+            width: 28px;
+            height: 28px;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .calendar thead tr {
+            border-bottom: 2px solid #5a6a7a;
+        }
+
+        .calendar th {
+            font-weight: bold;
+            padding-bottom: 6px;
+        }
+
+        .calendar .weekend {
+            color: #a0b0c8;
+        }
+
+        .calendar td:hover {
+            color: red;
+            cursor: pointer;
+        }

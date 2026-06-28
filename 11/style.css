@@ -1,0 +1,387 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', Arial, sans-serif;
+    color: #1d1d1d;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+}
+
+.container {
+    max-width: 1124px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 72px;
+    box-shadow: 0 -3px 10px rgba(0,0,0,0.3);
+    background: #fff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header__flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__flex > img {
+    margin-left: 3%;
+}
+
+.header__flex nav {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.header__flex nav a {
+    font-size: 14px;
+    font-weight: 600;
+    color: #1d1d1d;
+}
+
+.header__flex nav img {
+    margin-left: 16px;
+    margin-right: 24px;
+    width: 24px;
+}
+
+
+.search {
+    display: flex;
+    justify-content: center;
+    background: #fff;
+    padding: 20px 0;
+    border-bottom: 1px solid #e8e8e8;
+}
+
+.search__input {
+    width: 100%;
+    height: 48px;
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    padding: 0 16px;
+    font-size: 15px;
+    outline: none;
+    background: #f6f6f6;
+}
+
+.search__input:focus {
+    border-color: #aaa;
+    background: #fff;
+}
+
+
+
+.restor {
+    display: flex;
+    justify-content: center;
+    padding-bottom: 89px;
+}
+
+.restor .container > p {
+    font-size: 22px;
+    font-weight: 700;
+    margin-top: 56px;
+    margin-bottom: 0;
+}
+
+.restor__price {
+    display: flex;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.restor__price__elem {
+    flex: 0 0 308px;
+    cursor: pointer;
+    color: #1d1d1d;
+    text-decoration: none;
+}
+
+.restor__price__elem img {
+    width: 308px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.restor__price__elem p:nth-child(2) {
+    font-size: 16px;
+    font-weight: 600;
+    margin-top: 10px;
+    margin-bottom: 4px;
+}
+
+.restor__price__elem p:nth-child(3) {
+    font-size: 14px;
+    color: #626262;
+    margin-bottom: 2px;
+}
+
+.restor__price__elem p:nth-child(4) {
+    font-size: 13px;
+    color: #1d1d1d;
+}
+
+
+.restaurant-hero {
+    position: relative;
+    height: 280px;
+    overflow: hidden;
+}
+
+.restaurant-hero__img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.restaurant-hero__info {
+    position: absolute;
+    bottom: 32px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: rgba(255,255,255,0.92);
+    padding: 20px 28px;
+    border-radius: 8px;
+    min-width: 280px;
+    text-align: center;
+}
+
+.restaurant-hero__title {
+    font-size: 22px;
+    font-weight: 700;
+    margin: 0 0 6px;
+}
+
+.restaurant-hero__meta {
+    font-size: 13px;
+    color: #626262;
+    margin-bottom: 14px;
+}
+
+.restaurant-hero__btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    padding: 10px 28px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.restaurant-hero__btn:hover {
+    background: #333;
+}
+
+.restaurant-nav {
+    display: flex;
+    gap: 0;
+    border-bottom: 2px solid #e8e8e8;
+    margin: 24px 0 32px;
+    flex-wrap: wrap;
+}
+
+.restaurant-nav__link {
+    padding: 12px 18px;
+    font-size: 14px;
+    color: #626262;
+    border-bottom: 2px solid transparent;
+    margin-bottom: -2px;
+}
+
+.restaurant-nav__link:hover {
+    color: #1d1d1d;
+}
+
+.restaurant-nav__link_active {
+    color: #1d1d1d;
+    font-weight: 700;
+    border-bottom-color: #1d1d1d;
+}
+
+
+
+.restaurant-menu {
+    padding-bottom: 60px;
+}
+
+.restaurant-menu__title {
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 16px;
+}
+
+.menu-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.menu-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    border-bottom: 1px solid #e8e8e8;
+    gap: 16px;
+}
+
+.menu-item__info {
+    flex: 1;
+}
+
+.menu-item__name {
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 4px;
+}
+
+.menu-item__desc {
+    font-size: 13px;
+    color: #626262;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.menu-item__price {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.menu-item__img {
+    width: 100px;
+    height: 80px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+}
+
+
+.footer {
+    background: #1d1d1d;
+    color: #fff;
+    padding: 40px 0 24px;
+}
+
+.footer__top {
+    display: flex;
+    gap: 60px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+
+.footer__brand p {
+    font-size: 12px;
+    color: #aaa;
+    margin: 12px 0 16px;
+}
+
+.footer__brand img {
+    height: 28px;
+}
+
+.footer__social {
+    display: flex;
+    gap: 12px;
+}
+
+.footer__social img {
+    width: 24px;
+    height: 24px;
+    filter: brightness(0) invert(1);
+    opacity: 0.7;
+}
+
+.footer__col {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.footer__col-title {
+    font-size: 13px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 4px;
+}
+
+.footer__col a {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.footer__col a:hover {
+    color: #fff;
+}
+
+.footer__apps {
+    margin-bottom: 28px;
+    border-top: 1px solid #333;
+    padding-top: 24px;
+}
+
+.footer__apps img {
+    height: 36px;
+}
+
+.footer__bottom {
+    display: flex;
+    gap: 24px;
+    flex-wrap: wrap;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.footer__bottom a {
+    font-size: 12px;
+    color: #777;
+}
+
+.footer__bottom a:hover {
+    color: #fff;
+}
+
+
+@media (max-width: 768px) {
+    .restor__price__elem {
+        flex: 0 0 100%;
+    }
+
+    .restor__price__elem img {
+        width: 100%;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .restaurant-hero {
+        height: 200px;
+    }
+
+    .footer__top {
+        flex-direction: column;
+        gap: 24px;
+    }
+}

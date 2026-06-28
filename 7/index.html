@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практическая работа 7</title>
+    <link rel="stylesheet" href="index.css">
+    <style>
+    </style>
+</head>
+<body>
+    <form>
+        <input type="text" placeholder="Плейсхолдер">
+    </form>
+    <form>
+        <input type="text" value="Value">
+    </form>
+    <form>
+        <input type="text" placeholder="disabled" disabled>
+    </form>
+    <form>
+        <input type="password" value="123456">
+    </form>  
+    <form>
+        <textarea placeholder="Введите текст" name="" id="" cols="30" rows="10"></textarea>
+    </form>
+    <form>
+        <input type="submit" value="Кнопка через тег input">
+    </form>
+    <form>
+        <button>Кнопка через тег button</button>
+    </form>
+
+    <form id="label">
+        <input type="text" placeholder="Плейсхолдер" id="input1">
+        <span>Это метка для инпута - <label for="input1">нажмите на меня </label>- и инпут получит фокус!</span>
+    </form>
+    <form>
+    <button>Отправить на сервер</button>
+    </form>
+
+    <form> 
+        <input type="checkbox" id="checkbox1">
+        <span>Это метка для чекбоксов:<label for="checkbox1">нажмите на меня</label> чекбокс сменит галочку!</span>
+    </form>
+    <form>    
+        <input type="checkbox" checked>
+        <span>Я отмечен по умолчанию!</span>
+    </form>
+    <form>
+        <input type="checkbox" disabled>
+        <span>Я disabled!</span>
+    </form>
+
+    <form id="radio">
+        <p>Эта группа радиокнопок - только одна из них может быть отмечена!</p>
+    <article>
+        <input type="radio" name="radio1">
+        <span>Это метка для радио</span>
+    </article> 
+    <article>
+        <input type="radio" name="radio1">
+        <span>Это метка для радио</span>
+    </article>
+    
+    </form>
+    <form>
+        <button>Отправить на сервер</button>
+    </form>
+    <form>
+        <select>
+            <option>Нью-Йорк</option>
+        </select>
+        <select name="second" size="3">
+            <option>Нью-Йорк</option>
+            <option>Париж</option>
+            <option>Москва</option>
+        </select>
+        <select name="third" size="5">
+            <option>Минск</option>
+            <option>Москва</option>
+            <option>Париж</option>
+            <option>Нью-Йорк</option>
+            <option>Варшава</option>
+        </select>
+        <input type="submit" value="Отправить на сервер">
+    </form>
+
+    <form>
+        <input type="file">
+        <button>Отправить на сервер</button>
+    </form>
+
+    <form>
+        <fieldset>
+            <legend>Выберите кнопочку</legend>
+            <input type="radio" name="1">
+            <input type="radio" name="1">
+            <input type="radio" name="1">
+            <input type="text" placeholder="Ваше имя...">
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Выберите ешё кнопочку</legend>
+            <input type="radio" name="2">
+            <input type="radio" name="2">
+            <input type="radio" name="2">
+            <input type="radio" name="2" disabled>
+            <input type="radio" name="2" disabled>
+
+        </fieldset>
+        <br>
+        <br>
+        <button>Отправить на сервер</button>
+    </form>
+
+    <form>
+        <article class="resize">
+            <textarea placeholder="Ограничена ширина и высота" name="" id="ta1" cols="30" rows="10"></textarea>
+            <textarea name="" id="ta2" cols="30" rows="10" id="ta2"></textarea>
+            <textarea name="" id="ta3" cols="30" rows="10" id="ta3"></textarea>
+            <textarea name="" id="ta4" cols="30" rows="10" id="ta4"></textarea>
+        </article>
+    </form>
+
+</body>

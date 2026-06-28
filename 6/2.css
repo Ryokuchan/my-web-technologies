@@ -1,0 +1,61 @@
+body{
+    margin-left: 32%;
+ }
+ 
+h2 {
+	color: blue;
+}
+
+p {	
+	text-align: justify;
+	font-size: 16px;
+	margin: 10px 0;
+}
+
+
+.bord_1 {
+	padding: 0px 15px 5px 20px;
+	border: 2px solid grey;
+	width: 700px;
+	height: 380px;
+}
+
+.bord_2 {
+	margin-top: 30px;
+	padding: 0px 15px 5px 20px;
+	border: 2px solid grey;
+	width: 700px;
+	height: 455px;
+}
+
+.bord_3 {
+	margin-top: 30px;
+	padding: 0px 15px 5px 20px;
+	border: 2px solid grey;
+	width: 700px;
+	height: 440px;
+}
+
+
+a:link, .bord a:visited{
+	color: red;
+	text-decoration: none;
+	float: right;
+}
+
+a{
+	color: blue;
+}
+
+a:hover{
+	color: red;
+	text-decoration: underline;
+}
+
+.image-left {
+        float: left;
+        margin: 0 10px 10px 0;
+        max-width: 300px;
+		border: 1px solid black;
+        }
+

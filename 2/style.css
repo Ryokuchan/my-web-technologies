@@ -1,0 +1,41 @@
+body{
+    color: #093;
+    font-size: 14px;
+    font-family: Arial;
+}
+p{
+    letter-spacing: 10px;
+}
+.kursiv{
+    font-style: italic;
+    text-decoration: underline;
+}
+.par3{
+    font-family: 'Comic Sans';
+    font-size: 25pt;
+    text-indent: 50px;
+}
+.rich{
+    font-family: 'Arial';
+    font-size: 15pt;
+    font-weight: bold;
+    font-style: italic;
+    color: orange;
+    line-height: 25pt;
+}
+.perenos{
+    white-space: nowrap;
+}
+.red{
+    color: #F00;
+    text-transform: uppercase;
+}
+.new_class{
+    font-family: 'Courier';
+    font-size: 12pt;
+    text-transform: uppercase;
+    letter-spacing: 200%;
+    text-decoration: underline;
+    text-indent: 2cm;
+    line-height: 200%;
+}

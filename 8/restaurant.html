@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Анкета посетителя ресторана</title>
+    <link rel="stylesheet" href="restaurant.css">
+</head>
+<body>
+    <form action="#" method="post">
+
+        <h1>Анкета посетителя ресторана</h1>
+
+        <fieldset>
+            <legend>Контактная информация</legend>
+
+            <div class="form-group">
+                <label for="name">Имя</label>
+                <input id="name" name="name" type="text">
+            </div>
+            <div class="form-group">
+                <label for="phone">Телефон</label>
+                <input id="phone" name="phone" type="tel">
+            </div>
+            <div class="form-group">
+                <label for="email">Email</label>
+                <input id="email" name="email" type="email">
+            </div>
+            <div class="form-group">
+                <label for="visit_date">Дата посещения</label>
+                <input id="visit_date" name="visit_date" type="date">
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Персональная информация</legend>
+
+            <div class="form-group">
+                <label for="age">Возраст</label>
+                <input id="age" name="age" type="number" min="1" max="100" step="1">
+            </div>
+            <div class="form-group">
+                <label for="cuisine">Любимая кухня</label>
+                <select id="cuisine" name="cuisine">
+                    <option>Русская</option>
+                    <option>Итальянская</option>
+                    <option>Японская</option>
+                    <option>Французская</option>
+                    <option>Китайская</option>
+                </select>
+            </div>
+            <div class="form-group align-top">
+                <label for="dishes">Какие блюда Вы хотели бы увидеть в меню?</label>
+                <textarea id="dishes" name="dishes" rows="4"></textarea>
+            </div>
+        </fieldset>
+
+        <fieldset>
+            <legend>Оценка нашего заведения</legend>
+
+            <p class="question">Почему Вы выбрали наше заведение?</p>
+            <label class="radio-label"><input type="radio" name="reason" value="location"> Недалеко от дома/работы</label>
+            <label class="radio-label"><input type="radio" name="reason" value="ad"> Увидел рекламу</label>
+            <label class="radio-label"><input type="radio" name="reason" value="advice"> Посоветовали</label>
+            <label class="radio-label"><input type="radio" name="reason" value="price"> Оптимальное соотношение цены и качества</label>
+
+            <p class="question">Вы будете рекомендовать наше заведение своим знакомым?</p>
+            <label class="radio-label"><input type="radio" name="recommend" value="yes"> Да</label>
+            <label class="radio-label"><input type="radio" name="recommend" value="no"> Нет</label>
+        </fieldset>
+
+        <div class="btn-wrap">
+            <input type="submit" value="Отправить">
+        </div>
+
+    </form>
+</body>
+</html>
